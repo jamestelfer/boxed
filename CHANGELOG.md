@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.4](https://github.com/jamestelfer/boxed/compare/v1.3.3...v1.3.4) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update dependency goreleaser to v2.20.3 ([#52](https://github.com/jamestelfer/boxed/issues/52)) ([13770d6](https://github.com/jamestelfer/boxed/commit/13770d63970c0b12a8677b64fadc5b21e6fdd342))
+* **deps:** update github actions ([#50](https://github.com/jamestelfer/boxed/issues/50)) ([e834051](https://github.com/jamestelfer/boxed/commit/e83405150cd1db08a4c6f94df4fe42658129b5c6))
+* **deps:** update go dependencies ([#49](https://github.com/jamestelfer/boxed/issues/49)) ([05c2367](https://github.com/jamestelfer/boxed/commit/05c2367298193981bfd0ff1961cbc17d3f45ee17))
+* **deps:** update jdx/mise-action action to v5.4.0 ([#55](https://github.com/jamestelfer/boxed/issues/55)) ([f76c99c](https://github.com/jamestelfer/boxed/commit/f76c99cd57e3a9d308dcec3061bc4fe81ca3bd8d))
+* **deps:** update module github.com/charmbracelet/x/ansi to v0.12.0 ([#54](https://github.com/jamestelfer/boxed/issues/54)) ([5455762](https://github.com/jamestelfer/boxed/commit/5455762689bd7b8b3a0f21793997b5c04b22dc78))
+
 ## [1.3.3](https://github.com/jamestelfer/boxed/compare/v1.3.2...v1.3.3) (2026-11-12)
 
 
