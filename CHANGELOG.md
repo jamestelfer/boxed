@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.3.5](https://github.com/jamestelfer/boxed/compare/v1.3.4...v1.3.5) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency go to v1.27.5 ([#57](https://github.com/jamestelfer/boxed/issues/57)) ([f2d1e8d](https://github.com/jamestelfer/boxed/commit/f2d1e8d7f8193ad0e26486d58dfc710bd9526103))
+* **deps:** update dependency goreleaser to v2.20.5 ([#58](https://github.com/jamestelfer/boxed/issues/58)) ([4939241](https://github.com/jamestelfer/boxed/commit/4939241f913ffae432edb983a1dbd06f9d112fff))
+* **deps:** update github actions ([#56](https://github.com/jamestelfer/boxed/issues/56)) ([1038325](https://github.com/jamestelfer/boxed/commit/10383252a951eb613dc4b93350fe8ea08e68a923))
+* **deps:** update go dependencies ([#59](https://github.com/jamestelfer/boxed/issues/59)) ([2095cca](https://github.com/jamestelfer/boxed/commit/2095cca10f64e065a8bbf4343f6b55ef9d1c3b36))
+
 ## [1.3.4](https://github.com/jamestelfer/boxed/compare/v1.3.3...v1.3.4) (2026-12-04)
 
 
