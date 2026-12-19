@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.6](https://github.com/jamestelfer/boxed/compare/v1.3.5...v1.3.6) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update go dependencies ([#63](https://github.com/jamestelfer/boxed/issues/63)) ([0e94cfb](https://github.com/jamestelfer/boxed/commit/0e94cfbab3c1970bc482735f20e95f04d2b9ad16))
+* **deps:** update jdx/mise-action action to v5.6.0 ([#61](https://github.com/jamestelfer/boxed/issues/61)) ([bbf3434](https://github.com/jamestelfer/boxed/commit/bbf3434b919326943746c55cfdd22f290264ca89))
+* **deps:** update mise packages ([#64](https://github.com/jamestelfer/boxed/issues/64)) ([23366e6](https://github.com/jamestelfer/boxed/commit/23366e6d6b3ccfe5500f7f4dbb03cdb94e8d2f7e))
+
 ## [1.3.5](https://github.com/jamestelfer/boxed/compare/v1.3.4...v1.3.5) (2026-12-12)
 
 
